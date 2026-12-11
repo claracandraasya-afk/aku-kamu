@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Untuk Ibu, Cinta Sepanjang Masa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Audio Latar -->
+  <audio id="bg-music" loop>
+    <source src="assets/music.mp3" type="audio/mpeg" />
+    Musik latar tidak didukung oleh browser Anda.
+  </audio>
+
+  <!-- ==================== HALAMAN PEMBUKA ==================== -->
+  <section id="page-home" class="page active">
+    <div class="container">
+      <div class="bouquet-illustration">
+        <!-- Ilustrasi buket bunga dengan CSS -->
+        <div class="flower f1"></div>
+        <div class="flower f2"></div>
+        <div class="flower f3"></div>
+        <div class="flower f4"></div>
+        <div class="flower f5"></div>
+        <div class="flower f6"></div>
+        <div class="leaves"></div>
+        <div class="wrap"></div>
+      </div>
+
+      <h1 class="greeting">Hai, Ibu Sayang! ❤️</h1>
+      <p class="intro">Ada sesuatu yang ingin aku sampaikan untuk Ibu.</p>
+
+      <button id="btn-open" class="btn-primary">Buka Hadiah</button>
+    </div>
+  </section>
+
+  <!-- ==================== HALAMAN UCPAN ==================== -->
+  <section id="page-message" class="page">
+    <div class="container">
+      <h2 class="page-title">Selamat Hari Ibu</h2>
+      <div class="typing-box" id="typing-output"></div>
+      <button id="btn-to-memories" class="btn-primary">Lihat Kenangan</button>
+    </div>
+  </section>
+
+  <!-- ==================== HALAMAN KENANGAN ==================== -->
+  <section id="page-memories" class="page">
+    <div class="container">
+      <h2 class="page-title">Kenangan Indah</h2>
+      <p class="memory-quote">"Setiap kenangan bersamamu adalah hal terindah dalam hidupku."</p>
+
+      <!-- Album Scrapbook -->
+      <div class="scrapbook-album">
+        <!-- Navigasi Album -->
+        <div class="album-nav">
+          <button id="album-prev" class="album-nav-btn">← Sebelumnya</button>
+          <span id="album-page-indicator">Lembar 1 / 2</span>
+          <button id="album-next" class="album-nav-btn">Selanjutnya →</button>
+        </div>
+
+        <!-- Kontainer Flip Book -->
+        <div class="flip-book" id="flip-book">
+          
+<!-- LEMBAR 1 -->
+<div class="album-page album-page-1" id="album-page-1">
+  <div class="page-content">
+    <div class="scrap-paper">
+
+      <!-- Foto Landscape 1 -->
+      <div class="photo-slot photo-landscape">
+        <img src="assets/photo1.jpeg" alt="Foto bersama Ibu"
+          onerror="this.style.display='none'; this.parentElement.querySelector('.photo-placeholder').style.display='flex';">
+        <div class="photo-placeholder">Foto 1 (Landscape)</div>
+      </div>
+
+      <!-- Foto Landscape 2 -->
+      <div class="photo-slot photo-landscape">
+        <img src="assets/photo2.jpeg" alt="Foto bersama Ibu"
+          onerror="this.style.display='none'; this.parentElement.querySelector('.photo-placeholder').style.display='flex';">
+        <div class="photo-placeholder">Foto 2 (Landscape)</div>
+      </div>
+
+      <div class="ribbon-decoration">✿</div>
+      <div class="heart-sticker">❤</div>
+      <div class="heart-sticker heart-sticker-2">💖</div>
+
+      <div class="scrap-note">Hari-hari yang indah bersamamu, Ibu.</div>
+    </div>
+  </div>
+</div>
+
+          <!-- LEMBAR 2 -->
+          <div class="album-page album-page-2" id="album-page-2">
+            <div class="page-content">
+              <div class="scrap-paper">
+                <!-- 3 Foto Polaroid -->
+                <div class="polaroid-group">
+                  <div class="polaroid-frame">
+                    <img src="assets/photo3.jpeg" alt="Foto masa bayi" onerror="this.style.display='none'; this.parentElement.querySelector('.photo-placeholder').style.display='flex';">
+                    <div class="photo-placeholder">Foto 3</div>
+                  </div>
+                  <div class="polaroid-frame">
+                    <img src="assets/photo4.jpeg" alt="Foto masa bayi" onerror="this.style.display='none'; this.parentElement.querySelector('.photo-placeholder').style.display='flex';">
+                    <div class="photo-placeholder">Foto 4</div>
+                  </div>
+                  <div class="polaroid-frame">
+                    <img src="assets/photo5.jpeg" alt="Foto masa bayi" onerror="this.style.display='none'; this.parentElement.querySelector('.photo-placeholder').style.display='flex';">
+                    <div class="photo-placeholder">Foto 5</div>
+                  </div>
+                </div>
+                <!-- Tulisan -->
+                <div class="scrap-quote">"Dari kecil sampai sekarang, Ibu selalu menjadi bagian terindah dalam hidupku."</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button id="btn-to-final" class="btn-primary">Pesan Terakhir</button>
+    </div>
+  </section>
+
+  <!-- ==================== HALAMAN PESAN TERAKHIR ==================== -->
+  <section id="page-final" class="page">
+    <div class="container">
+      <h2 class="page-title">Untuk Ibu</h2>
+      <div class="final-message">
+        Ibu, mungkin aku tidak selalu bisa mengungkapkan rasa sayangku lewat kata-kata.
+        Tapi percayalah, aku sangat menyayangimu. Semoga Ibu selalu sehat, bahagia, dan panjang umur.
+        Aku ingin terus membuat Ibu tersenyum dan bangga.<br/><br/>
+        I love you, Mom! ❤️
+      </div>
+
+      <div class="falling-container" id="falling-container"></div>
+      <button id="btn-restart" class="btn-primary">Kembali ke Awal</button>
+    </div>
+  </section>
+
+  <!-- Tombol On/Off Musik (selalu terlihat) -->
+  <div class="music-control">
+    <button id="btn-music" class="music-btn" title="Musik">🎵 ON</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
